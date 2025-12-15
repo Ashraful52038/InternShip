@@ -1,6 +1,5 @@
-import Navigation from "@/components/Navigation";
-import TestAntd from "@/components/TestAntd";
-import "./globals.css";
+
+import Navigation from "../../components/Navigation";
 
 // app/layout.tsx - Correct structure
 export default function RootLayout({
@@ -12,9 +11,7 @@ export default function RootLayout({
     // There should be only ONE <html> tag at this top level
     <html lang="en">
       <body>
-        <Navigation />
-        <TestAntd/>
-        {/* <AntForm /> */}
+        <Navigation/>
         Layout
         {/* Your entire app's content (children) must go inside the <body> */}
         {children}
